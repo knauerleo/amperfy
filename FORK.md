@@ -429,6 +429,15 @@ Die App spricht nur noch Subsonic mit dem Login-Host. Die Songpicker-API (`/api/
 | UI-15 | `Amperfy/Fork.xcstrings` (neu, App), `DriftShare/Fork.xcstrings` (neu, Teilen-Erweiterung), `project.pbxproj`, alle Fork-Dateien mit sichtbaren Texten, Fork-Zeilen in `HomeSection.swift`, `SearchVC.swift`, `MiniPlayerView.swift` | Deutsche Texte für den Fork. Basis bleibt Englisch, Deutsch kommt dazu (`knownRegions` + `de`, Katalog mit `en` und `de`). Alle Fork-Texte laufen über `String(localized: "…", table: "Fork")`, also eine eigene Tabelle: Upstream-Texte (UIKit-Literale, SwiftUI-`Text`, App Intents in der Standardtabelle `Localizable`) finden dort nichts und bleiben unverändert englisch. AmperfyKit-Texte (`ForkMenuText`, Home-Sektionen „Most Played“, „Top Rated“, „Decades“, „Made for You“, Jahrzehnte „90er“, Spotlight-Beschreibungen, Proxy-Fehler) lesen aus dem Katalog der App (`Bundle.main`). Die Teilen-Erweiterung hat einen eigenen Katalog. Zahlen: eigene Schlüssel für 1 und mehrere („1 Album“/„%lld Alben“), Umstellungen mit `%1$@`/`%2$@`. Ansprache „du“. Die Sprache folgt dem iPhone bzw. Einstellungen › Drift › Sprache. Neue Fork-Texte gehören in die Tabelle `Fork` und von Hand in `Amperfy/Fork.xcstrings` (das App-Target extrahiert keine Schlüssel, `SWIFT_EMIT_LOC_STRINGS` ist dort aus). Nebenwirkung: Systemtexte (Abbrechen, Bearbeiten, Datumsangaben) erscheinen auf einem deutschen iPhone jetzt deutsch, auch in Upstream-Ansichten. Offen (TASKS UI-15b): Upstream-Texte, vom Fork nur umbenannte Upstream-Texte, `EventLogger`-Themen |
 | UI-16 | – | Entscheidung: Das Fork-Design gilt nur auf dem iPhone. iPad und Mac bleiben im Upstream-Stil (Home, Suche, Detailseiten werden dort nicht nachgezogen). |
 
+### F-14 Widgets (Branch `f14-widgets`, WIP)
+
+WIP, nie kompiliert. Quellen: `DriftWidgets/` (Widgets „Zuletzt gehört“, „Favoriten mischen“, Taste im Kontrollzentrum),
+`Amperfy/DriftWidgetBridge.swift`, `Shared/DriftAppGroup.swift`, `Shared/DriftWidgetIntents.swift`, App Group in
+`Amperfy/Amperfy.entitlements`, Hook in `AppDelegate.swift`. Noch nicht in `project.pbxproj`, der Branch baut so nicht.
+Target nach PLA-Akzeptanz mit `Helper/add-extension-target.py` anlegen (bundleId `de.knauerleo.amperfy-music.Widgets`,
+Shared-Dateien `DriftAppGroup.swift`, `DriftWidgetIntents.swift`), `DriftWidgetBridge.swift` mit `Helper/add-swift-file.py`
+in die App. App Group `group.de.knauerleo.amperfy-music`.
+
 ### Hilfsskript
 
 `Helper/add-swift-file.py <Neu.swift> <Nachbar.swift>` trägt eine neue Datei ins Projekt ein, in dieselbe Gruppe und
