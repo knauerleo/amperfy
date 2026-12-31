@@ -167,8 +167,9 @@ private final class SongDurationParser: NSObject, XMLParserDelegate {
 // MARK: - BackendAudioPlayer
 
 extension BackendAudioPlayer {
-  /// Seeking needs a stream with known length (a cached file always has one).
+  /// Seeking needs a stream with known length (a cached file always has one), or the
+  /// fallback per file or `timeOffset` (F-22).
   var forkCanSeek: Bool {
-    duration.isFinite && duration > 0
+    (duration.isFinite && duration > 0) || forkCanSeekWithOffset
   }
 }

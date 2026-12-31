@@ -158,6 +158,7 @@ class AlbumDetailVC: SingleSnapshotFetchedResultsTableViewController<SongMO> {
         self.appDelegate.eventLogger.report(topic: "Album Sync", error: error)
       }
       self.detailOperationsView?.refresh()
+      self.forkPrewarmSongs() // Fork: F-22
     }
   }
 

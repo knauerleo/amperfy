@@ -50,6 +50,8 @@ final public class NetworkMonitor: NetworkMonitorFacade {
     self.notificationHandler = notificationHandler
   }
 
+  public var forkIsLowDataMode: Bool { networkPath.wrappedValue.isConstrained } // Fork: F-22
+
   public var connectionTypeChangedCB: ConnectionTypeChangedCallack? {
     get { _connectionTypeChangedCB.wrappedValue }
     set { _connectionTypeChangedCB.wrappedValue = newValue }

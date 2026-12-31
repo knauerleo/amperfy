@@ -85,6 +85,10 @@ xcrun devicectl device install app --device 2145C18E-BC23-508B-BAFD-2F3556A4C825
 - **CarPlay:** Das Entitlement `com.apple.developer.carplay-audio` ist entfernt, weil Apple es nur auf Antrag vergibt.
   Beantragen unter developer.apple.com/contact/carplay („CarPlay Audio App“). Nach der Freigabe die Zeile in
   `Amperfy/Amperfy.entitlements` wieder einfügen. Der CarPlay-Code selbst ist unverändert.
+  Für Debug-Builds im Simulator gilt `Amperfy/Amperfy-Simulator.entitlements` (Kopie mit `carplay-audio`, gesetzt über
+  `CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]` nur in Debug). Der Simulator prüft kein Provisioning, deshalb läuft
+  CarPlay dort ohne Freigabe: Simulator → I/O → External Displays → CarPlay. Gerät, Archive und TestFlight bleiben ohne.
+  Nach der Freigabe die Kopie und die Zeile im Projekt wieder entfernen.
 - **ATS:** `NSAllowsArbitraryLoads` ist im Original schon gesetzt. HTTP zu LAN- und VPN-IPs funktioniert ohne weitere Änderung.
 - **TestFlight:** App-Eintrag in App Store Connect mit der Bundle-ID `de.knauerleo.amperfy-music` ist angelegt (2026-10-29),
   Build 2.1.2 (1) nur intern, 2.1.2 (2) auch für externe Tests. Archivieren und hochladen:
@@ -92,6 +96,8 @@ xcrun devicectl device install app --device 2145C18E-BC23-508B-BAFD-2F3556A4C825
   danach `xcodebuild -exportArchive` mit `method = app-store-connect`, `destination = upload`,
   `testFlightInternalTestingOnly = false` und `manageAppVersionAndBuildNumber = true` (Xcode zählt die Build-Nummer hoch).
   Mit `testFlightInternalTestingOnly = true` lässt sich der Build keiner externen Gruppe zuweisen.
+  2026-10-30: weiterer Upload (Build-Nummer von Xcode vergeben) mit dem ungetesteten F-22-Stand (Vorwärmen, Spulen per
+  `timeOffset`) und dem Messcode `ForkStreamTiming`, nicht committet.
 
 ---
 

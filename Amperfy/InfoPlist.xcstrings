@@ -1,6 +1,12 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "amperfy" : {
+
+    },
+    "Amperfy" : {
+
+    },
     "CFBundleDisplayName" : {
       "comment" : "Fork: app name on the home screen, in notifications and in Control Center",
       "extractionState" : "extracted_with_value",
@@ -36,6 +42,12 @@
           }
         }
       }
+    },
+    "drift music" : {
+
+    },
+    "Drift Music" : {
+
     }
   },
   "version" : "1.0"

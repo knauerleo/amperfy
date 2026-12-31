@@ -79,6 +79,7 @@ final class SearchForkState: NSObject {
   static let historyLimit = 8
   static let genreLimit = 12
   static let youTubeLimit = 15
+  static let prewarmLimit = 5
 
   weak var searchVC: SearchVC?
   var genres = [Genre]()
@@ -94,6 +95,8 @@ final class SearchForkState: NSObject {
   var lyricsState = LyricsState.hint
   var lyricsHits = [LyricsSearchHit]()
   var lyricsTask: Task<Void, Never>?
+  /// F-22: warms the top library results once they stood for 300 ms.
+  var prewarmTask: Task<Void, Never>?
   /// The text of the last lyrics search, focus changes also update the search results.
   var lyricsText = ""
   let log = OSLog(subsystem: "Amperfy", category: "YouTubeMusic")
@@ -188,6 +191,7 @@ extension SearchVC {
 
   /// Called when the search text is empty again.
   func forkReset() {
+    forkCancelPrewarm()
     forkResetLyrics()
     fork.youTubeState = .idle
     fork.youTubeHits = []
@@ -202,6 +206,29 @@ extension SearchVC {
     // placeholders belong to the YouTube Music section only
     songs.removeAll { $0.isYouTubeMusicPlaceholder }
     forkUpdateTopHit(searchText: searchController.searchBar.text ?? "")
+    forkSchedulePrewarm()
+  }
+
+  /// F-22: the top hit and the first library songs, when the results stand for 300 ms.
+  private func forkSchedulePrewarm() {
+    forkCancelPrewarm()
+    var candidates = [AbstractPlayable]()
+    if case let .song(song) = fork.topHit { candidates.append(song) }
+    candidates += songs.prefix(SearchForkState.prewarmLimit).map { $0 as AbstractPlayable }
+    guard !candidates.isEmpty else { return }
+    fork.prewarmTask = Task { @MainActor in
+      try? await Task.sleep(nanoseconds: 300_000_000)
+      guard !Task.isCancelled else { return }
+      StreamPrewarmer.shared?.prewarm(
+        Array(candidates.prefix(SearchForkState.prewarmLimit)),
+        source: "Search"
+      )
+    }
+  }
+
+  private func forkCancelPrewarm() {
+    fork.prewarmTask?.cancel()
+    fork.prewarmTask = nil
   }
 
   var forkIsSearching: Bool {

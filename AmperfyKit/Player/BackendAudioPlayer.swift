@@ -104,6 +104,7 @@ class BackendAudioPlayer: NSObject {
   private var timerElapsedTimeInterval: Timer?
   private var timerLyricsTimeInterval: Timer?
   private var volumePlayer: Float = 1.0
+  let forkSeekOffset = ForkSeekOffsetState() // Fork: F-22 stream restarted at timeOffset
 
   private var player: AudioStreamingPlayer?
   private var equalizer: AVAudioUnitEQ?
@@ -175,11 +176,11 @@ class BackendAudioPlayer: NSObject {
   }
 
   var elapsedTime: Double {
-    player?.elapsedTime() ?? 0.0
+    (player?.elapsedTime() ?? 0.0) + forkSeekOffset.offset // Fork: F-22
   }
 
   var duration: Double {
-    player?.duration ?? 0.0
+    forkSeekOffset.duration(stream: player?.duration ?? 0.0) // Fork: F-22
   }
 
   var playbackRate: PlaybackRate {
@@ -279,6 +280,7 @@ class BackendAudioPlayer: NSObject {
 
   @MainActor
   private func itemFinishedPlaying() {
+    forkSeekOffset.reset(for: nil) // Fork: F-22 a queued item starts at 0
     isTriggerReinsertPlayableAllowed = true
     isPreviousPlaylableFinshed = true
     if nextPreloadedPlayable != nil {
@@ -338,6 +340,8 @@ class BackendAudioPlayer: NSObject {
   }
 
   func seek(toSecond: Double) {
+    ForkStreamTiming.seek(to: toSecond, allowed: forkCanSeek, duration: duration) // Fork: F-22 measurement
+    if forkSeekWithOffset(toSecond: toSecond) { return } // Fork: F-22 file or timeOffset
     if currentPlayUrl != "", player?.getState() == .playing || player?.getState() == .paused {
       guard forkCanSeek else { return } // Fork: F-18 a stream without length can't seek
       seekTimeWhenStarted = nil
@@ -394,10 +398,12 @@ class BackendAudioPlayer: NSObject {
   }
 
   private func handleRequest(playable: AbstractPlayable) {
+    forkSeekOffset.reset(for: playable) // Fork: F-22
     if isPreviousPlaylableFinshed, let nextPreloadedPlayable = nextPreloadedPlayable,
        nextPreloadedPlayable == playable {
       // Do nothing next preloaded playable has already been queued to player
       os_log(.default, "Play Preloaded: %s", nextPreloadedPlayable.displayString)
+      ForkStreamTiming.requested(playable, kind: "preloaded") // Fork: F-22 measurement
       currentPreparedUrl = ""
       currentPlayUrl = nextPreloadedUrl
       playType = perloadedPlayType
@@ -430,6 +436,7 @@ class BackendAudioPlayer: NSObject {
       }
       currentReplayGainValue = playable.replayGainTrackGain
       applyReplayGain()
+      ForkStreamTiming.requested(playable, kind: "cache") // Fork: F-22 measurement
       insertCachedPlayable(playable: playable)
       isPlaying = shouldPlaybackStart
       responder?.notifyItemPreparationFinished()
@@ -459,11 +466,13 @@ class BackendAudioPlayer: NSObject {
         }
       }
 
+      ForkStreamTiming.requested(playable, kind: "stream") // Fork: F-22 measurement
       Task { @MainActor in
         do {
           currentReplayGainValue = playable.replayGainTrackGain
           applyReplayGain()
           try await insertStreamPlayable(playable: playable)
+          ForkStreamTiming.handedToPlayer(url: currentPreparedUrl) // Fork: F-22 measurement
           isPlaying = shouldPlaybackStart
           if self.isAutoCachePlayedItems, !playable.isRadio,
              let accountInfo = playable.account?.info {
@@ -517,6 +526,7 @@ class BackendAudioPlayer: NSObject {
     activeTranscodingFormat = nil
     preloadTranscodingFormat = nil
     seekTimeWhenStarted = nil
+    forkSeekOffset.reset(for: nil) // Fork: F-22
     isPlaying = false
     playType = nil
 
@@ -792,6 +802,7 @@ extension BackendAudioPlayer: AudioStreaming.AudioPlayerDelegate {
 
       currentPreparedUrl = ""
       currentPlayUrl = url
+      ForkStreamTiming.started(duration: { [weak self] in self?.forkCanSeek == true ? 1 : 0 }, progress: { [weak self] in self?.player?.elapsedTime() ?? 0 }) // Fork: F-22 measurement
       if shouldPlaybackStart {
         continuePlay()
         audioAnalyzer.play()
@@ -800,6 +811,7 @@ extension BackendAudioPlayer: AudioStreaming.AudioPlayerDelegate {
         audioAnalyzer.stop()
       }
 
+      forkDidStartPlaying() // Fork: F-22 pending seek in a stream without length
       if let seekTimeWhenStarted {
         player?.seek(to: seekTimeWhenStarted)
         self.seekTimeWhenStarted = nil
@@ -816,7 +828,9 @@ extension BackendAudioPlayer: AudioStreaming.AudioPlayerDelegate {
     player: AudioStreaming.AudioPlayer,
     with newState: AudioStreaming.AudioPlayerState,
     previous: AudioStreaming.AudioPlayerState
-  ) {}
+  ) {
+    Task { @MainActor in ForkStreamTiming.state("\(newState)") } // Fork: F-22 measurement
+  }
 
   nonisolated func audioPlayerDidFinishPlaying(
     player: AudioStreaming.AudioPlayer,
@@ -859,5 +873,41 @@ extension BackendAudioPlayer: AudioStreaming.AudioPlayerDelegate {
     Task { @MainActor in
       self.responder?.didReadStreamMetadata(metadata)
     }
+  }
+}
+
+// MARK: - Fork: F-22 access for BackendAudioPlayer+ForkSeekOffset.swift
+
+extension BackendAudioPlayer {
+  var forkStreamDuration: Double { player?.duration ?? 0.0 }
+  var forkHasStarted: Bool { currentPlayUrl != "" }
+  var forkNetworkMonitor: NetworkMonitorFacade { networkMonitor }
+  var forkSeekTimeWhenStarted: Double? {
+    get { seekTimeWhenStarted }
+    set { seekTimeWhenStarted = newValue }
+  }
+
+  func forkBackendApi(_ accountInfo: AccountInfo) -> BackendApi { getBackendApiCB(accountInfo) }
+  func forkFileURL(for playable: AbstractPlayable) -> URL? { cacheProxy.getFileURL(forPlayable: playable) }
+  func forkPlayerSeek(to second: Double) { player?.seek(to: second) }
+
+  /// Replaces the running entry of the same playable, without counting a new play.
+  func forkReplace(
+    playable: AbstractPlayable,
+    url: URL,
+    playType newPlayType: PlayType,
+    httpHeaders: [String: String] = [:],
+    seekWhenStarted: Double?
+  ) {
+    currentPlayUrl = "" // the cancelled entry must not count as finished
+    nextPreloadedPlayable = nil
+    nextPreloadedUrl = ""
+    playType = newPlayType
+    if newPlayType == .cache {
+      activeStreamingBitrate = nil
+      activeTranscodingFormat = nil
+    }
+    insert(playable: playable, withUrl: url, queueType: .play, httpHeaders: httpHeaders)
+    seekTimeWhenStarted = seekWhenStarted
   }
 }

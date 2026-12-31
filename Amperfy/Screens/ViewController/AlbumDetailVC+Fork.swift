@@ -36,6 +36,12 @@ extension AlbumDetailVC {
     tableView.estimatedRowHeight = ForkRowMetrics.albumTrackRowHeight
   }
 
+  /// F-22: warms the transcoding cache for the songs without a file in the app.
+  func forkPrewarmSongs() {
+    guard isViewLoaded, view.window != nil else { return }
+    StreamPrewarmer.shared?.prewarm(album.songs, source: "Album")
+  }
+
   func forkLoadYouTubeShelf() {
     let artistName = album.artist?.name ?? album.subtitle ?? ""
     let artistId = album.artist?.id

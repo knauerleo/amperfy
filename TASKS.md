@@ -5,7 +5,9 @@ Regeln aus `DESIGN-AUDIT.md` §7 gelten weiter: neue Dateien statt Umbauten, XIB
 
 ## Active
 
-- [ ] **F-16 CarPlay wieder einschalten** - Antrag bei Apple (developer.apple.com/contact/carplay, „CarPlay Audio App“), danach Entitlement in `Amperfy/Amperfy.entitlements` zurück
+- [ ] **F-16 CarPlay wieder einschalten** - Antrag gestellt am 2026-10-29, wartet auf Apple. Antrag bei Apple (developer.apple.com/contact/carplay, „CarPlay Audio App“), danach Entitlement in `Amperfy/Amperfy.entitlements` zurück. Bis dahin im Simulator testbar (`Amperfy-Simulator.entitlements`, Debug)
+
+- [ ] **F-22 Streaming: Vorwärmen, Spulen, YouTube-Start** - gemessen 2026-10-30 (Stream 0,6–2,0 s bis zum ersten Ton, YouTube 14,8 s, laufender Stream nie spulbar). Pi: Transcoding-Cache 10 GB + nächtliches Vorwandeln. App: HEAD-Vorwärmen aus Suche und Albumseite, Spulen per `timeOffset` bzw. Wechsel auf die Auto-Cache-Datei. YouTube: erst Analyse und Optionen mit Zahlen, dann Entscheidung. Messcode (`ForkStreamTiming.swift`, Hooks „Fork: F-22 measurement“) nach der Abschlussmessung ausbauen
 
 ## Someday
 

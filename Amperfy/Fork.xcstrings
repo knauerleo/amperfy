@@ -1,4198 +1,4228 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    " · %lld songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": " · %lld Songs"
+  "sourceLanguage" : "en",
+  "strings" : {
+    " · %lld songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · %lld Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": " · %lld songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · %lld songs"
           }
         }
       }
     },
-    "%@ plays": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ Wiedergaben"
+    "%@ on YouTube Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ auf YouTube Music"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ plays"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ on YouTube Music"
           }
         }
       }
     },
-    "%@ Radio": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ Radio"
+    "%@ plays" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Wiedergaben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ Radio"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ plays"
           }
         }
       }
     },
-    "%@: Popular": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@: Beliebt"
+    "%@ Radio" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Radio"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@: Popular"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Radio"
           }
         }
       }
     },
-    "%lld Albums": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Alben"
+    "%@: Popular" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: Beliebt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Albums"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: Popular"
           }
         }
       }
     },
-    "%lld Artists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Künstler"
+    "%lld Albums" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Alben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Artists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Albums"
           }
         }
       }
     },
-    "%lld Genres": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Genres"
+    "%lld already there" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld schon da"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Genres"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld already there"
           }
         }
       }
     },
-    "%lld plays": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Wiedergaben"
+    "%lld Artists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld plays"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Artists"
           }
         }
       }
     },
-    "%lld Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Songs"
+    "%lld downloading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld werden geladen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld downloading"
           }
         }
       }
     },
-    "%llds": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%llder"
+    "%lld Genres" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Genres"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%llds"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Genres"
           }
         }
       }
     },
-    "1 Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Album"
+    "%lld Min" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Min"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
           }
         }
       }
     },
-    "1 Artist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Künstler"
+    "%lld plays" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Wiedergaben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Artist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld plays"
           }
         }
       }
     },
-    "1 Genre": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Genre"
+    "%lld Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Genre"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Songs"
           }
         }
       }
     },
-    "1 play": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Wiedergabe"
+    "%llds" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%llder"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 play"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%llds"
           }
         }
       }
     },
-    "1 Song": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Song"
+    "1 Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Album"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 Song"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Album"
           }
         }
       }
     },
-    "About": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Info"
+    "1 Artist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "About"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Artist"
           }
         }
       }
     },
-    "About %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Über %@"
+    "1 downloading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 wird geladen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "About %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 downloading"
           }
         }
       }
     },
-    "Add %lld Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Songs hinzufügen"
+    "1 Genre" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Genre"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add %lld Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Genre"
           }
         }
       }
     },
-    "Add Current List to Playlist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aktuelle Liste zur Playlist hinzufügen"
+    "1 play" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Wiedergabe"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add Current List to Playlist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 play"
           }
         }
       }
     },
-    "Add Duplicates": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doppelte hinzufügen"
+    "1 Song" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Song"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add Duplicates"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Song"
           }
         }
       }
     },
-    "Add to Favorites": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zu Favoriten hinzufügen"
+    "About" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add to Favorites"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
           }
         }
       }
     },
-    "Add to Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zur Bibliothek hinzufügen"
+    "About %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add to Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About %@"
           }
         }
       }
     },
-    "Add to Playlist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zur Playlist hinzufügen"
+    "Add %lld Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Songs hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add to Playlist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add %lld Songs"
           }
         }
       }
     },
-    "Add to Queue": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zur Warteschlange"
+    "Add Current List to Playlist" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Liste zur Playlist hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Add to Queue"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Current List to Playlist"
           }
         }
       }
     },
-    "Added to Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zur Bibliothek hinzugefügt"
+    "Add Duplicates" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelte hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Added to Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Duplicates"
           }
         }
       }
     },
-    "Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album"
+    "Add to Favorites" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Favoriten hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to Favorites"
           }
         }
       }
     },
-    "Albums": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alben"
+    "Add to Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Bibliothek hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Albums"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to Library"
           }
         }
       }
     },
-    "All %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle %@"
+    "Add to Playlist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Playlist hinzufügen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to Playlist"
           }
         }
       }
     },
-    "All Categories": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle Kategorien"
+    "Add to Queue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Warteschlange"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All Categories"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add to Queue"
           }
         }
       }
     },
-    "All Home sections are hidden.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle Bereiche von Home sind ausgeblendet."
+    "Added to Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Bibliothek hinzugefügt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All Home sections are hidden."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to Library"
           }
         }
       }
     },
-    "All Playlists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle Playlists"
+    "AirPlay" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All Playlists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AirPlay"
           }
         }
       }
     },
-    "All Time": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gesamt"
+    "Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All Time"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album"
           }
         }
       }
     },
-    "Are you sure to add %lld favorite songs to the download queue?": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wirklich %lld Lieblingssongs zur Download-Warteschlange hinzufügen?"
+    "Album Download Failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album konnte nicht geladen werden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Are you sure to add %lld favorite songs to the download queue?"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album Download Failed"
           }
         }
       }
     },
-    "Artist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler"
+    "Album Not Available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album nicht verfügbar"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Artist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album Not Available"
           }
         }
       }
     },
-    "Artist Radio": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler-Radio"
+    "Albums" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Artist Radio"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albums"
           }
         }
       }
     },
-    "Artists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler"
+    "All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Artists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All"
           }
         }
       }
     },
-    "at %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "bei %@"
+    "All %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "at %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All %@"
           }
         }
       }
     },
-    "Based on %@ by %@, licensed under GPLv3": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Basiert auf %1$@ von %2$@, lizenziert unter GPLv3"
+    "All Categories" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Kategorien"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Based on %@ by %@, licensed under GPLv3"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Categories"
           }
         }
       }
     },
-    "Browse": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entdecken"
+    "All Home sections are hidden." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Bereiche von Home sind ausgeblendet."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Browse"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Home sections are hidden."
           }
         }
       }
     },
-    "Cancel": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abbrechen"
+    "All Playlists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Playlists"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancel"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Playlists"
           }
         }
       }
     },
-    "Change or turn off the sleep timer": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sleep-Timer ändern oder ausschalten"
+    "All songs are already in your library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Songs sind schon in deiner Bibliothek"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Change or turn off the sleep timer"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All songs are already in your library"
           }
         }
       }
     },
-    "Clear Queue": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Warteschlange leeren"
+    "All Time" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesamt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clear Queue"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Time"
           }
         }
       }
     },
-    "Close Player": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Player schließen"
+    "Are you sure to add %lld favorite songs to the download queue?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirklich %lld Lieblingssongs zur Download-Warteschlange hinzufügen?"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Close Player"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Are you sure to add %lld favorite songs to the download queue?"
           }
         }
       }
     },
-    "Collapses the biography": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Klappt die Biografie zu"
+    "Artist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collapses the biography"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artist"
           }
         }
       }
     },
-    "Connected. The proxy lists %lld downloads of this account.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verbunden. Der Proxy führt %lld Downloads dieses Accounts."
+    "Artist Not Available" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler nicht verfügbar"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Connected. The proxy lists %lld downloads of this account."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artist Not Available"
           }
         }
       }
     },
-    "Connected. The proxy lists 1 download of this account.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verbunden. Der Proxy führt 1 Download dieses Accounts."
+    "Artist Radio" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler-Radio"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Connected. The proxy lists 1 download of this account."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artist Radio"
           }
         }
       }
     },
-    "Connecting…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verbinde…"
+    "Artist: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Connecting…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artist: %@"
           }
         }
       }
     },
-    "Continue": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiterhören"
+    "Artists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continue"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artists"
           }
         }
       }
     },
-    "Continue Listening": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiterhören"
+    "at %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bei %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continue Listening"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "at %@"
           }
         }
       }
     },
-    "Continue Listening?": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiterhören?"
+    "Based on %@ by %@, licensed under GPLv3" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basiert auf %1$@ von %2$@, lizenziert unter GPLv3"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Continue Listening?"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Based on %@ by %@, licensed under GPLv3"
           }
         }
       }
     },
-    "Create": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Anlegen"
+    "Browse" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entdecken"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Browse"
           }
         }
       }
     },
-    "Create a playlist, then add songs from any list or from the player.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Leg eine Playlist an und füge dann Songs aus jeder Liste oder aus dem Player hinzu."
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Create a playlist, then add songs from any list or from the player."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
           }
         }
       }
     },
-    "Custom Proxy URL": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eigene Proxy-URL"
+    "Change or turn off the sleep timer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep-Timer ändern oder ausschalten"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Custom Proxy URL"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change or turn off the sleep timer"
           }
         }
       }
     },
-    "Daily Mix": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Daily Mix"
+    "Clear Queue" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warteschlange leeren"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Daily Mix"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Queue"
           }
         }
       }
     },
-    "Decades": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jahrzehnte"
+    "Close lyrics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songtext schließen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Decades"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close lyrics"
           }
         }
       }
     },
-    "Discography": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diskografie"
+    "Close Player" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player schließen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Discography"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Player"
           }
         }
       }
     },
-    "Download albums, playlists or songs to listen without a connection.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lade Alben, Playlists oder Songs, um ohne Verbindung zu hören."
+    "Collapses the biography" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klappt die Biografie zu"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download albums, playlists or songs to listen without a connection."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapses the biography"
           }
         }
       }
     },
-    "Download Failed": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download fehlgeschlagen"
+    "Connected. The proxy lists %lld downloads of this account." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden. Der Proxy führt %lld Downloads dieses Accounts."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download Failed"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected. The proxy lists %lld downloads of this account."
           }
         }
       }
     },
-    "Download failed": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download fehlgeschlagen"
+    "Connected. The proxy lists 1 download of this account." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbunden. Der Proxy führt 1 Download dieses Accounts."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download failed"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected. The proxy lists 1 download of this account."
           }
         }
       }
     },
-    "Download Favorite Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lieblingssongs laden"
+    "Connecting…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinde…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download Favorite Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connecting…"
           }
         }
       }
     },
-    "Downloaded on This Device": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auf diesem Gerät geladen"
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiterhören"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloaded on This Device"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
           }
         }
       }
     },
-    "Downloading": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lädt"
+    "Continue Listening" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiterhören"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloading"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue Listening"
           }
         }
       }
     },
-    "Downloading…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lädt…"
+    "Continue Listening?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiterhören?"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloading…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue Listening?"
           }
         }
       }
     },
-    "Downloads": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloads"
+    "Create" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anlegen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloads"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create"
           }
         }
       }
     },
-    "Downloads are not available (%@).": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloads sind nicht verfügbar (%@)."
+    "Create a playlist, then add songs from any list or from the player." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leg eine Playlist an und füge dann Songs aus jeder Liste oder aus dem Player hinzu."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloads are not available (%@)."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a playlist, then add songs from any list or from the player."
           }
         }
       }
     },
-    "Drift has counted %lld plays since %@.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Drift hat seit %2$@ %1$lld Wiedergaben gezählt."
+    "Custom Proxy URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene Proxy-URL"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Drift has counted %lld plays since %@."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom Proxy URL"
           }
         }
       }
     },
-    "Edit Home": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Home bearbeiten"
+    "Daily Mix" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daily Mix"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit Home"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daily Mix"
           }
         }
       }
     },
-    "Failed": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fehlgeschlagen"
+    "Decades" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jahrzehnte"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Failed"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decades"
           }
         }
       }
     },
-    "Failed: %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fehlgeschlagen: %@"
+    "Discography" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diskografie"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Failed: %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discography"
           }
         }
       }
     },
-    "Fans Also Like": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fans mögen auch"
+    "Download Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album laden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fans Also Like"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Album"
           }
         }
       }
     },
-    "Favorite Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lieblingssongs"
+    "Download albums, playlists or songs to listen without a connection." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade Alben, Playlists oder Songs, um ohne Verbindung zu hören."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favorite Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download albums, playlists or songs to listen without a connection."
           }
         }
       }
     },
-    "Favorites and similar songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favoriten und ähnliche Songs"
+    "Download failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download fehlgeschlagen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favorites and similar songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download failed"
           }
         }
       }
     },
-    "Favorites you haven't heard in a while": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favoriten, die du länger nicht gehört hast"
+    "Download Failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download fehlgeschlagen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favorites you haven't heard in a while"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Failed"
           }
         }
       }
     },
-    "From the play history on this device.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aus dem Wiedergabeverlauf auf diesem Gerät."
+    "Download Favorite Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lieblingssongs laden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "From the play history on this device."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Favorite Songs"
           }
         }
       }
     },
-    "From the play history on this device. Songs without a history entry count with their total plays.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aus dem Wiedergabeverlauf auf diesem Gerät. Songs ohne Eintrag im Verlauf zählen mit allen ihren Wiedergaben."
+    "Download Missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlende laden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "From the play history on this device. Songs without a history entry count with their total plays."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Missing"
           }
         }
       }
     },
-    "Genres": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Genres"
+    "Download Whole Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ganzes Album laden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Genres"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download Whole Album"
           }
         }
       }
     },
-    "Go to Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zum Album"
+    "Downloaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geladen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go to Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloaded"
           }
         }
       }
     },
-    "Go to Artist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zum Künstler"
+    "Downloaded on This Device" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Gerät geladen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go to Artist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloaded on This Device"
           }
         }
       }
     },
-    "Go to Podcast": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zum Podcast"
+    "Downloading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Go to Podcast"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading"
           }
         }
       }
     },
-    "In Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In der Bibliothek"
+    "Downloading Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album wird geladen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading Album"
           }
         }
       }
     },
-    "In your library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In deiner Bibliothek"
+    "Downloading…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In your library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading…"
           }
         }
       }
     },
-    "Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bibliothek"
+    "Downloads" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads"
           }
         }
       }
     },
-    "Listening Time": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hörzeit"
+    "Downloads are not available (%@)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads sind nicht verfügbar (%@)."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Listening Time"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads are not available (%@)."
           }
         }
       }
     },
-    "Loading downloads…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lade Downloads…"
+    "Downloads the missing songs into your library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lädt die fehlenden Songs in deine Bibliothek"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading downloads…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads the missing songs into your library"
           }
         }
       }
     },
-    "Lyrics": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songtext"
+    "Drift has counted %lld plays since %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drift hat seit %2$@ %1$lld Wiedergaben gezählt."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lyrics"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drift has counted %lld plays since %@."
           }
         }
       }
     },
-    "Lyrics: %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songtext: %@"
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lyrics: %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
           }
         }
       }
     },
-    "Made for You": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Für dich"
+    "Edit Home" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home bearbeiten"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Made for You"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Home"
           }
         }
       }
     },
-    "Many Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Viele Songs"
+    "EP" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EP"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Many Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EP"
           }
         }
       }
     },
-    "Most Played": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Meistgehört"
+    "Failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlgeschlagen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Most Played"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed"
           }
         }
       }
     },
-    "Name": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Name"
+    "Failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlgeschlagen: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Name"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed: %@"
           }
         }
       }
     },
-    "Neutral Accent": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neutrale Akzentfarbe"
+    "Fans Also Like" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fans mögen auch"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neutral Accent"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fans Also Like"
           }
         }
       }
     },
-    "New Playlist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neue Playlist"
+    "Favorite Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lieblingssongs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "New Playlist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorite Songs"
           }
         }
       }
     },
-    "Next": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiter"
+    "Favorites" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoriten"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Next"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorites"
           }
         }
       }
     },
-    "No Albums": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Alben"
+    "Favorites and similar songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoriten und ähnliche Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Albums"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorites and similar songs"
           }
         }
       }
     },
-    "No albums from the %@ in your library.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Alben der %@ in deiner Bibliothek."
+    "Favorites you haven't heard in a while" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoriten, die du länger nicht gehört hast"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No albums from the %@ in your library."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorites you haven't heard in a while"
           }
         }
       }
     },
-    "No Downloads": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Downloads"
+    "Filter" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtern"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Downloads"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter"
           }
         }
       }
     },
-    "No Favorite Albums": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Lieblingsalben"
+    "From the play history on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus dem Wiedergabeverlauf auf diesem Gerät."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Favorite Albums"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the play history on this device."
           }
         }
       }
     },
-    "No Favorite Artists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Lieblingskünstler"
+    "From the play history on this device. Songs without a history entry count with their total plays." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus dem Wiedergabeverlauf auf diesem Gerät. Songs ohne Eintrag im Verlauf zählen mit allen ihren Wiedergaben."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Favorite Artists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From the play history on this device. Songs without a history entry count with their total plays."
           }
         }
       }
     },
-    "No Favorite Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Lieblingssongs"
+    "From YouTube Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von YouTube Music"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Favorite Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From YouTube Music"
           }
         }
       }
     },
-    "No Playlists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Playlists"
+    "Genres" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genres"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Playlists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genres"
           }
         }
       }
     },
-    "No Plays Yet": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch nichts gehört"
+    "Go to Album" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Album"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No Plays Yet"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to Album"
           }
         }
       }
     },
-    "No similar songs found": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine ähnlichen Songs gefunden"
+    "Go to Artist" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No similar songs found"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to Artist"
           }
         }
       }
     },
-    "No YouTube Music downloads yet. Songs you play or add from the YouTube Music results in Search show up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch keine Downloads von YouTube Music. Songs, die du aus den YouTube-Music-Treffern der Suche abspielst oder hinzufügst, erscheinen hier."
+    "Go to Podcast" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum Podcast"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No YouTube Music downloads yet. Songs you play or add from the YouTube Music results in Search show up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to Podcast"
           }
         }
       }
     },
-    "Not available: %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht verfügbar: %@"
+    "Home" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not available: %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
           }
         }
       }
     },
-    "Not Now": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nicht jetzt"
+    "In Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Bibliothek"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Not Now"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Library"
           }
         }
       }
     },
-    "Nothing here yet": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch nichts da"
+    "In your library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In deiner Bibliothek"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nothing here yet"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In your library"
           }
         }
       }
     },
-    "Nothing here yet.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Noch nichts da."
+    "Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothek"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nothing here yet."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Library"
           }
         }
       }
     },
-    "Now Playing": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Läuft gerade"
+    "Listening Time" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hörzeit"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Now Playing"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listening Time"
           }
         }
       }
     },
-    "Offline mode only shows downloaded albums.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Im Offline-Modus erscheinen nur geladene Alben."
+    "Loading album…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade Album…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Offline mode only shows downloaded albums."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading album…"
           }
         }
       }
     },
-    "Offline mode only shows downloaded music. Download albums or playlists to see them here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Im Offline-Modus erscheint nur geladene Musik. Lade Alben oder Playlists, um sie hier zu sehen."
+    "Loading artist…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade Künstler…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Offline mode only shows downloaded music. Download albums or playlists to see them here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading artist…"
           }
         }
       }
     },
-    "OK": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
+    "Loading downloads…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade Downloads…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "OK"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading downloads…"
           }
         }
       }
     },
-    "On Repeat": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On Repeat"
+    "Lyrics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songtext"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On Repeat"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyrics"
           }
         }
       }
     },
-    "Only on YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur auf YouTube Music"
+    "Lyrics: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songtext: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Only on YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lyrics: %@"
           }
         }
       }
     },
-    "Open Player": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Player öffnen"
+    "Made for You" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für dich"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open Player"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Made for You"
           }
         }
       }
     },
-    "Opens the player": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Öffnet den Player"
+    "Many Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viele Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opens the player"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Many Songs"
           }
         }
       }
     },
-    "Paused": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pausiert"
+    "Missing from Your Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlt in deiner Sammlung"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Paused"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missing from Your Library"
           }
         }
       }
     },
-    "Pauses after this Episode": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pausiert nach dieser Folge"
+    "More" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pauses after this Episode"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More"
           }
         }
       }
     },
-    "Pauses after this Song": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pausiert nach diesem Song"
+    "Most Played" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meistgehört"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pauses after this Song"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most Played"
           }
         }
       }
     },
-    "Pauses at %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pausiert um %@"
+    "Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pauses at %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
           }
         }
       }
     },
-    "Play": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abspielen"
+    "Neutral Accent" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neutrale Akzentfarbe"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Play"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neutral Accent"
           }
         }
       }
     },
-    "Play All": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle abspielen"
+    "New Playlist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Playlist"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Play All"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Playlist"
           }
         }
       }
     },
-    "Play Next": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Als Nächstes spielen"
+    "Next" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Play Next"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
           }
         }
       }
     },
-    "Playback Proxy": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proxy für die Wiedergabe"
+    "No Albums" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Alben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playback Proxy"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Albums"
           }
         }
       }
     },
-    "Playlist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlist"
+    "No albums from the %@ in your library." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Alben der %@ in deiner Bibliothek."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No albums from the %@ in your library."
           }
         }
       }
     },
-    "Playlists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlists"
+    "No Downloads" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Downloads"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Downloads"
           }
         }
       }
     },
-    "Playlists from your server show up here. New playlists need online mode.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlists von deinem Server erscheinen hier. Neue Playlists brauchen den Online-Modus."
+    "No Favorite Albums" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Lieblingsalben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlists from your server show up here. New playlists need online mode."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Favorite Albums"
           }
         }
       }
     },
-    "Plays": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wiedergaben"
+    "No Favorite Artists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Lieblingskünstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Plays"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Favorite Artists"
           }
         }
       }
     },
-    "Plays counted on this device.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auf diesem Gerät gezählte Wiedergaben."
+    "No Favorite Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Lieblingssongs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Plays counted on this device."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Favorite Songs"
           }
         }
       }
     },
-    "Please enter an address like https://music.example.com.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bitte gib eine Adresse wie https://music.example.com ein."
+    "No lyrics for this song" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Songtext für diesen Song"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Please enter an address like https://music.example.com."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No lyrics for this song"
           }
         }
       }
     },
-    "Podcasts you subscribe to on your server show up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Podcasts, die du auf deinem Server abonniert hast, erscheinen hier."
+    "No Playlists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Playlists"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Podcasts you subscribe to on your server show up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Playlists"
           }
         }
       }
     },
-    "Popular": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beliebt"
+    "No Plays Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts gehört"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Popular"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Plays Yet"
           }
         }
       }
     },
-    "Proxy URL": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proxy-URL"
+    "No similar songs found" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine ähnlichen Songs gefunden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proxy URL"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No similar songs found"
           }
         }
       }
     },
-    "Recent": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zuletzt"
+    "No songs found with these lyrics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Songs mit diesem Text gefunden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recent"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No songs found with these lyrics"
           }
         }
       }
     },
-    "Rediscover": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wiederentdecken"
+    "No YouTube Music downloads yet. Songs you play or add from the YouTube Music results in Search show up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Downloads von YouTube Music. Songs, die du aus den YouTube-Music-Treffern der Suche abspielst oder hinzufügst, erscheinen hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rediscover"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No YouTube Music downloads yet. Songs you play or add from the YouTube Music results in Search show up here."
           }
         }
       }
     },
-    "Refresh": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aktualisieren"
+    "No YouTube Music ID was sent." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es wurde keine YouTube-Music-ID mitgeschickt."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Refresh"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No YouTube Music ID was sent."
           }
         }
       }
     },
-    "Remove Download": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download entfernen"
+    "Not available: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verfügbar: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Remove Download"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not available: %@"
           }
         }
       }
     },
-    "Remove from Favorites": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aus Favoriten entfernen"
+    "Not Now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht jetzt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Remove from Favorites"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Now"
           }
         }
       }
     },
-    "Retry": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erneut"
+    "Nothing here yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts da"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Retry"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing here yet"
           }
         }
       }
     },
-    "Saved %@ in %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gespeichert %1$@ in %2$@"
+    "Nothing here yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nichts da."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved %@ in %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing here yet."
           }
         }
       }
     },
-    "Saved %@ on another device": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gespeichert %@ auf einem anderen Gerät"
+    "Now Playing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Läuft gerade"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saved %@ on another device"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now Playing"
           }
         }
       }
     },
-    "Saving": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichert"
+    "Offline mode only shows downloaded albums." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Offline-Modus erscheinen nur geladene Alben."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saving"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline mode only shows downloaded albums."
           }
         }
       }
     },
-    "Saving…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speichert…"
+    "Offline mode only shows downloaded music. Download albums or playlists to see them here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Offline-Modus erscheint nur geladene Musik. Lade Alben oder Playlists, um sie hier zu sehen."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saving…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offline mode only shows downloaded music. Download albums or playlists to see them here."
           }
         }
       }
     },
-    "Scroll to Now Playing": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zum aktuellen Song"
+    "OK" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scroll to Now Playing"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         }
       }
     },
-    "Search Playlists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playlists durchsuchen"
+    "On Repeat" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Repeat"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search Playlists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Repeat"
           }
         }
       }
     },
-    "Search, playback and downloads go through the server of your account. It needs the YouTube Music proxy in front of Navidrome.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche, Wiedergabe und Downloads laufen über den Server deines Accounts. Dafür braucht es den YouTube-Music-Proxy vor Navidrome."
+    "Only on YouTube Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur auf YouTube Music"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search, playback and downloads go through the server of your account. It needs the YouTube Music proxy in front of Navidrome."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only on YouTube Music"
           }
         }
       }
     },
-    "Searching YouTube Music…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche auf YouTube Music…"
+    "Open Player" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player öffnen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Searching YouTube Music…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Player"
           }
         }
       }
     },
-    "Searching…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche…"
+    "Opens the artist on YouTube Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet den Künstler bei YouTube Music"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Searching…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the artist on YouTube Music"
           }
         }
       }
     },
-    "Server": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Server"
+    "Opens the player" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet den Player"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Server"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the player"
           }
         }
       }
     },
-    "Shows all lyrics": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt den ganzen Songtext"
+    "Pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shows all lyrics"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
           }
         }
       }
     },
-    "Shows the whole biography": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt die ganze Biografie"
+    "Paused" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shows the whole biography"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused"
           }
         }
       }
     },
-    "Shows YouTube Music results in Search and the download overview in Library.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt Treffer von YouTube Music in der Suche und die Download-Übersicht in der Bibliothek."
+    "Pauses after this Episode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert nach dieser Folge"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shows YouTube Music results in Search and the download overview in Library."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauses after this Episode"
           }
         }
       }
     },
-    "Shuffle": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zufall"
+    "Pauses after this Song" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert nach diesem Song"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shuffle"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauses after this Song"
           }
         }
       }
     },
-    "Shuffle All": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle zufällig"
+    "Pauses at %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert um %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shuffle All"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauses at %@"
           }
         }
       }
     },
-    "Similar on YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ähnliches auf YouTube Music"
+    "Play" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abspielen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Similar on YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play"
           }
         }
       }
     },
-    "Skip": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Überspringen"
+    "Play All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle abspielen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skip"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play All"
           }
         }
       }
     },
-    "Skip Back": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zurückspulen"
+    "Play Next" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als Nächstes spielen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skip Back"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play Next"
           }
         }
       }
     },
-    "Skip Duplicates": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Doppelte überspringen"
+    "Playback Proxy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proxy für die Wiedergabe"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skip Duplicates"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback Proxy"
           }
         }
       }
     },
-    "Skip Forward": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vorspulen"
+    "Player" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Skip Forward"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player"
           }
         }
       }
     },
-    "Sleep Timer: %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sleep-Timer: %@"
+    "Playing from" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird gespielt von"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sleep Timer: %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playing from"
           }
         }
       }
     },
-    "Some Songs are already in this Playlist.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Einige Songs sind schon in dieser Playlist."
+    "Playing from %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird gespielt von %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Some Songs are already in this Playlist."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playing from %@"
           }
         }
       }
     },
-    "Song": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song"
+    "Playlist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlist"
           }
         }
       }
     },
-    "Song Radio": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song-Radio"
+    "Playlists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song Radio"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists"
           }
         }
       }
     },
-    "Song · %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song · %@"
+    "Playlists from your server show up here. New playlists need online mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists von deinem Server erscheinen hier. Neue Playlists brauchen den Online-Modus."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Song · %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists from your server show up here. New playlists need online mode."
           }
         }
       }
     },
-    "Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs"
+    "Plays" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergaben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plays"
           }
         }
       }
     },
-    "Songs from YouTube Music play through the server of your account. If it points to Navidrome directly (port %lld), port %lld of the same host is used.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs von YouTube Music laufen über den Server deines Accounts. Zeigt er direkt auf Navidrome (Port %1$lld), wird Port %2$lld desselben Hosts verwendet."
+    "Plays counted on this device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf diesem Gerät gezählte Wiedergaben."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs from YouTube Music play through the server of your account. If it points to Navidrome directly (port %lld), port %lld of the same host is used."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plays counted on this device."
           }
         }
       }
     },
-    "Songs from YouTube Music play through this address, followed by /rest/stream.view.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs von YouTube Music laufen über diese Adresse, gefolgt von /rest/stream.view."
+    "Plays the missing songs from here" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spielt die fehlenden Songs ab hier"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs from YouTube Music play through this address, followed by /rest/stream.view."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plays the missing songs from here"
           }
         }
       }
     },
-    "Songs you listen to in Drift show up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs, die du in Drift hörst, erscheinen hier."
+    "Please enter an address like https://music.example.com." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitte gib eine Adresse wie https://music.example.com ein."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songs you listen to in Drift show up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Please enter an address like https://music.example.com."
           }
         }
       }
     },
-    "Sort, filter and search": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sortieren, filtern und suchen"
+    "Podcasts you subscribe to on your server show up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podcasts, die du auf deinem Server abonniert hast, erscheinen hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort, filter and search"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podcasts you subscribe to on your server show up here."
           }
         }
       }
     },
-    "Sync Favorites": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favoriten abgleichen"
+    "Popular" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beliebt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sync Favorites"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Popular"
           }
         }
       }
     },
-    "Sync Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bibliothek abgleichen"
+    "Proxy URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proxy-URL"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sync Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Proxy URL"
           }
         }
       }
     },
-    "Sync your library to see what you played recently, new albums and more.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gleiche deine Bibliothek ab, um zuletzt Gehörtes, neue Alben und mehr zu sehen."
+    "Queue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warteschlange"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sync your library to see what you played recently, new albums and more."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Queue"
           }
         }
       }
     },
-    "Tap ♥ on a song and it shows up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe bei einem Song auf ♥, dann erscheint er hier."
+    "Recent" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap ♥ on a song and it shows up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent"
           }
         }
       }
     },
-    "Tap ♥ on an album and it shows up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe bei einem Album auf ♥, dann erscheint es hier."
+    "Recently Added" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt hinzugefügt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap ♥ on an album and it shows up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recently Added"
           }
         }
       }
     },
-    "Tap ♥ on an artist and it shows up here.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe bei einem Künstler auf ♥, dann erscheint er hier."
+    "Recently Played" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt gespielt"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap ♥ on an artist and it shows up here."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recently Played"
           }
         }
       }
     },
-    "Test Connection": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verbindung testen"
+    "Rediscover" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederentdecken"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Test Connection"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rediscover"
           }
         }
       }
     },
-    "The proxy reported an error": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Proxy meldet einen Fehler"
+    "Refresh" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The proxy reported an error"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refresh"
           }
         }
       }
     },
-    "The proxy sent an invalid response": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Proxy hat ungültig geantwortet"
+    "Remove Download" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download entfernen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The proxy sent an invalid response"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove Download"
           }
         }
       }
     },
-    "The server of this account does not offer YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Server dieses Accounts bietet kein YouTube Music an"
+    "Remove from Favorites" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Favoriten entfernen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The server of this account does not offer YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from Favorites"
           }
         }
       }
     },
-    "Top Albums": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top-Alben"
+    "Repeat" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Albums"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repeat"
           }
         }
       }
     },
-    "Top Artists": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top-Künstler"
+    "Retry" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Artists"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry"
           }
         }
       }
     },
-    "Top Rated": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bestbewertet"
+    "Saved %@ in %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeichert %1$@ in %2$@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Rated"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved %@ in %@"
           }
         }
       }
     },
-    "Top Result": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top-Treffer"
+    "Saved %@ on another device" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeichert %@ auf einem anderen Gerät"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Result"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved %@ on another device"
           }
         }
       }
     },
-    "Top Songs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top-Songs"
+    "Saving" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichert"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Songs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving"
           }
         }
       }
     },
-    "Top Songs · %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top-Songs · %@"
+    "Saving…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichert…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Top Songs · %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saving…"
           }
         }
       }
     },
-    "Use white (Dark) or black (Light) for buttons and highlights instead of the theme color. Colors from the artwork stay.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiß (Dunkel) oder Schwarz (Hell) für Knöpfe und Hervorhebungen statt der Theme-Farbe. Farben aus dem Cover bleiben."
+    "Scroll to Now Playing" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum aktuellen Song"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use white (Dark) or black (Light) for buttons and highlights instead of the theme color. Colors from the artwork stay."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scroll to Now Playing"
           }
         }
       }
     },
-    "Waiting for download": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wartet auf Download"
+    "Search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Waiting for download"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
           }
         }
       }
     },
-    "Waiting…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wartet…"
+    "Search Playlists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playlists durchsuchen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Waiting…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search Playlists"
           }
         }
       }
     },
-    "Your most played, last 14 days": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Am meisten gehört, letzte 14 Tage"
+    "Search, playback and downloads go through the server of your account. It needs the YouTube Music proxy in front of Navidrome." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche, Wiedergabe und Downloads laufen über den Server deines Accounts. Dafür braucht es den YouTube-Music-Proxy vor Navidrome."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your most played, last 14 days"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search, playback and downloads go through the server of your account. It needs the YouTube Music proxy in front of Navidrome."
           }
         }
       }
     },
-    "Your Stats": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deine Statistik"
+    "Searching lyrics…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche in Songtexten…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Your Stats"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching lyrics…"
           }
         }
       }
     },
-    "YouTube Music is not reachable": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music ist nicht erreichbar"
+    "Searching YouTube Music…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche auf YouTube Music…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music is not reachable"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching YouTube Music…"
           }
         }
       }
     },
-    "YouTube Music is turned off. You can turn it on in Settings › YouTube Music.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music ist ausgeschaltet. Du kannst es unter Einstellungen › YouTube Music einschalten."
+    "Searching…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music is turned off. You can turn it on in Settings › YouTube Music."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching…"
           }
         }
       }
     },
-    "Use white (Dark) or black (Light) for buttons and highlights instead of mint. Colors from the artwork stay.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Weiß (Dunkel) oder Schwarz (Hell) für Knöpfe und Hervorhebungen statt Mint. Farben aus dem Cover bleiben."
+    "Server" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Use white (Dark) or black (Light) for buttons and highlights instead of mint. Colors from the artwork stay."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
           }
         }
       }
     },
-    "More": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mehr"
+    "Shows all lyrics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt den ganzen Songtext"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "More"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows all lyrics"
           }
         }
       }
     },
-    "Edit": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bearbeiten"
+    "Shows the album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt das Album"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Edit"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the album"
           }
         }
       }
     },
-    "View Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album ansehen"
+    "Shows the whole biography" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt die ganze Biografie"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "View Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows the whole biography"
           }
         }
       }
     },
-    "View Artist": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler ansehen"
+    "Shows YouTube Music results in Search and the download overview in Library." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt Treffer von YouTube Music in der Suche und die Download-Übersicht in der Bibliothek."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "View Artist"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows YouTube Music results in Search and the download overview in Library."
           }
         }
       }
     },
-    "Download Whole Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganzes Album laden"
+    "Shuffle" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zufall"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download Whole Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shuffle"
           }
         }
       }
     },
-    "Downloading Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album wird geladen"
+    "Shuffle All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle zufällig"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloading Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shuffle All"
           }
         }
       }
     },
-    "Album Download Failed": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album konnte nicht geladen werden"
+    "Similar on YouTube Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ähnliches auf YouTube Music"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album Download Failed"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Similar on YouTube Music"
           }
         }
       }
     },
-    "All songs are already in your library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle Songs sind schon in deiner Bibliothek"
+    "Single" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Single"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All songs are already in your library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Single"
           }
         }
       }
     },
-    "1 downloading": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 wird geladen"
+    "Singles & EPs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singles & EPs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "1 downloading"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singles & EPs"
           }
         }
       }
     },
-    "%lld downloading": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld werden geladen"
+    "Skip" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld downloading"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
           }
         }
       }
     },
-    "%lld already there": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld schon da"
+    "Skip Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurückspulen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld already there"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip Back"
           }
         }
       }
     },
-    "Single": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Single"
+    "Skip Duplicates" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelte überspringen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Single"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip Duplicates"
           }
         }
       }
     },
-    "EP": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "EP"
+    "Skip Forward" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorspulen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "EP"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip Forward"
           }
         }
       }
     },
-    "YouTube Music is only available online.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music gibt es nur online."
+    "Sleep Timer: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep-Timer: %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music is only available online."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep Timer: %@"
           }
         }
       }
     },
-    "Loading album…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lade Album…"
+    "Some Songs are already in this Playlist." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einige Songs sind schon in dieser Playlist."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading album…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some Songs are already in this Playlist."
           }
         }
       }
     },
-    "Album Not Available": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album nicht verfügbar"
+    "Song" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album Not Available"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song"
           }
         }
       }
     },
-    "Try Again": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erneut versuchen"
+    "Song · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song · %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Try Again"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song · %@"
           }
         }
       }
     },
-    "Opens the artist on YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Öffnet den Künstler bei YouTube Music"
+    "Song Radio" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song-Radio"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opens the artist on YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Song Radio"
           }
         }
       }
     },
-    "Artist: %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler: %@"
+    "Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Artist: %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs"
           }
         }
       }
     },
-    "Download Album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Album laden"
+    "Songs from YouTube Music play through the server of your account. If it points to Navidrome directly (port %lld), port %lld of the same host is used." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs von YouTube Music laufen über den Server deines Accounts. Zeigt er direkt auf Navidrome (Port %1$lld), wird Port %2$lld desselben Hosts verwendet."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download Album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs from YouTube Music play through the server of your account. If it points to Navidrome directly (port %lld), port %lld of the same host is used."
           }
         }
       }
     },
-    "Downloads the missing songs into your library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lädt die fehlenden Songs in deine Bibliothek"
+    "Songs from YouTube Music play through this address, followed by /rest/stream.view." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs von YouTube Music laufen über diese Adresse, gefolgt von /rest/stream.view."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloads the missing songs into your library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs from YouTube Music play through this address, followed by /rest/stream.view."
           }
         }
       }
     },
-    "Track %lld": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Track %lld"
+    "Songs you listen to in Drift show up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs, die du in Drift hörst, erscheinen hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Track %lld"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Songs you listen to in Drift show up here."
           }
         }
       }
     },
-    "Loading artist…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lade Künstler…"
+    "Sort" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortieren"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Loading artist…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort"
           }
         }
       }
     },
-    "Artist Not Available": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Künstler nicht verfügbar"
+    "Sort, filter and search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortieren, filtern und suchen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Artist Not Available"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sort, filter and search"
           }
         }
       }
     },
-    "Singles & EPs": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Singles & EPs"
+    "Switch to Music" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Musik wechseln"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Singles & EPs"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch to Music"
           }
         }
       }
     },
-    "Home": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Home"
+    "Switch to Podcasts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Podcasts wechseln"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Home"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch to Podcasts"
           }
         }
       }
     },
-    "No YouTube Music ID was sent.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Es wurde keine YouTube-Music-ID mitgeschickt."
+    "Sync Favorites" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favoriten abgleichen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No YouTube Music ID was sent."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync Favorites"
           }
         }
       }
     },
-    "Playing from": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wird gespielt von"
+    "Sync Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothek abgleichen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playing from"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync Library"
           }
         }
       }
     },
-    "Playing from %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wird gespielt von %@"
+    "Sync your library to see what you played recently, new albums and more." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gleiche deine Bibliothek ab, um zuletzt Gehörtes, neue Alben und mehr zu sehen."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Playing from %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync your library to see what you played recently, new albums and more."
           }
         }
       }
     },
-    "Repeat": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wiederholen"
+    "Tap ♥ on a song and it shows up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe bei einem Song auf ♥, dann erscheint er hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Repeat"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap ♥ on a song and it shows up here."
           }
         }
       }
     },
-    "Search": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche"
+    "Tap ♥ on an album and it shows up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe bei einem Album auf ♥, dann erscheint es hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Search"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap ♥ on an album and it shows up here."
           }
         }
       }
     },
-    "Shows the album": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zeigt das Album"
+    "Tap ♥ on an artist and it shows up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippe bei einem Künstler auf ♥, dann erscheint er hier."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Shows the album"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap ♥ on an artist and it shows up here."
           }
         }
       }
     },
-    "There is no album for this video on YouTube Music.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zu diesem Video gibt es kein Album bei YouTube Music."
+    "Tap Search to find songs with these lyrics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Suchen tippen, um Songs mit diesem Text zu finden"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "There is no album for this video on YouTube Music."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap Search to find songs with these lyrics"
           }
         }
       }
     },
-    "There is no artist for this video on YouTube Music.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zu diesem Video gibt es keinen Künstler bei YouTube Music."
+    "Tap to reopen %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tippen, um %@ wieder zu öffnen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "There is no artist for this video on YouTube Music."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to reopen %@"
           }
         }
       }
     },
-    "This is not a valid YouTube Music ID.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Das ist keine gültige YouTube-Music-ID."
+    "Test Connection" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbindung testen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This is not a valid YouTube Music ID."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test Connection"
           }
         }
       }
     },
-    "YouTube Music doesn't know this album, or it isn't reachable right now.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music kennt dieses Album nicht oder ist gerade nicht erreichbar."
+    "The lyrics search isn't available right now. Try again later." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Songtext-Suche ist gerade nicht erreichbar. Versuch es später noch mal."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music doesn't know this album, or it isn't reachable right now."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lyrics search isn't available right now. Try again later."
           }
         }
       }
     },
-    "YouTube Music doesn't know this artist, or it isn't reachable right now.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music kennt diesen Künstler nicht oder ist gerade nicht erreichbar."
+    "The lyrics search needs online mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Songtext-Suche geht nur im Online-Modus."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music doesn't know this artist, or it isn't reachable right now."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lyrics search needs online mode."
           }
         }
       }
     },
-    "YouTube Music doesn't know this song.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music kennt diesen Song nicht."
+    "The proxy reported an error" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Proxy meldet einen Fehler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music doesn't know this song."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The proxy reported an error"
           }
         }
       }
     },
-    "YouTube Music isn't reachable right now. Try again later.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music ist gerade nicht erreichbar. Versuch es später noch mal."
+    "The proxy sent an invalid response" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Proxy hat ungültig geantwortet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "YouTube Music isn't reachable right now. Try again later."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The proxy sent an invalid response"
           }
         }
       }
     },
-    "Missing from Your Library": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fehlt in deiner Sammlung"
+    "The server of this account does not offer YouTube Music" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server dieses Accounts bietet kein YouTube Music an"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Missing from Your Library"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server of this account does not offer YouTube Music"
           }
         }
       }
     },
-    "%@ on YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ auf YouTube Music"
+    "There is no album for this video on YouTube Music." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu diesem Video gibt es kein Album bei YouTube Music."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ on YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no album for this video on YouTube Music."
           }
         }
       }
     },
-    "From YouTube Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Von YouTube Music"
+    "There is no artist for this video on YouTube Music." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu diesem Video gibt es keinen Künstler bei YouTube Music."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "From YouTube Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no artist for this video on YouTube Music."
           }
         }
       }
     },
-    "Download Missing": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fehlende laden"
+    "This album isn't on YouTube Music." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Album gibt es nicht auf YouTube Music."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Download Missing"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This album isn't on YouTube Music."
           }
         }
       }
     },
-    "Plays the missing songs from here": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Spielt die fehlenden Songs ab hier"
+    "This is not a valid YouTube Music ID." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ist keine gültige YouTube-Music-ID."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Plays the missing songs from here"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This is not a valid YouTube Music ID."
           }
         }
       }
     },
-    "Tap to reopen %@": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippen, um %@ wieder zu öffnen"
+    "Top Albums" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top-Alben"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap to reopen %@"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Albums"
           }
         }
       }
     },
-    "%lld Min": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld Min"
+    "Top Artists" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top-Künstler"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%lld min"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Artists"
           }
         }
       }
     },
-    "Recently Added": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zuletzt hinzugefügt"
+    "Top Rated" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestbewertet"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recently Added"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Rated"
           }
         }
       }
     },
-    "Favorites": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favoriten"
+    "Top Result" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top-Treffer"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Favorites"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Result"
           }
         }
       }
     },
-    "Downloaded": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Geladen"
+    "Top Songs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top-Songs"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Downloaded"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Songs"
           }
         }
       }
     },
-    "Recently Played": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zuletzt gespielt"
+    "Top Songs · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top-Songs · %@"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recently Played"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Songs · %@"
           }
         }
       }
     },
-    "All": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle"
+    "Track %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track %lld"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "All"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track %lld"
           }
         }
       }
     },
-    "Sort": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sortieren"
+    "Try Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut versuchen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sort"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Again"
           }
         }
       }
     },
-    "Filter": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtern"
+    "Type at least 3 words of the lyrics, then tap Search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindestens 3 Wörter aus dem Songtext eingeben, dann auf Suchen tippen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filter"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type at least 3 words of the lyrics, then tap Search"
           }
         }
       }
     },
-    "Close lyrics": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Songtext schließen"
+    "Type at least 3 words of the lyrics." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gib mindestens 3 Wörter aus dem Songtext ein."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Close lyrics"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type at least 3 words of the lyrics."
           }
         }
       }
     },
-    "No lyrics for this song": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kein Songtext für diesen Song"
+    "Use white (Dark) or black (Light) for buttons and highlights instead of mint. Colors from the artwork stay." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiß (Dunkel) oder Schwarz (Hell) für Knöpfe und Hervorhebungen statt Mint. Farben aus dem Cover bleiben."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No lyrics for this song"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use white (Dark) or black (Light) for buttons and highlights instead of mint. Colors from the artwork stay."
           }
         }
       }
     },
-    "Pause": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pause"
+    "Use white (Dark) or black (Light) for buttons and highlights instead of the theme color. Colors from the artwork stay." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiß (Dunkel) oder Schwarz (Hell) für Knöpfe und Hervorhebungen statt der Theme-Farbe. Farben aus dem Cover bleiben."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pause"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use white (Dark) or black (Light) for buttons and highlights instead of the theme color. Colors from the artwork stay."
           }
         }
       }
     },
-    "Queue": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Warteschlange"
+    "View Album" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Album ansehen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Queue"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Album"
           }
         }
       }
     },
-    "AirPlay": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPlay"
+    "View Artist" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Künstler ansehen"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AirPlay"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View Artist"
           }
         }
       }
     },
-    "Volume": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lautstärke"
+    "Volume" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lautstärke"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Volume"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume"
           }
         }
       }
     },
-    "Switch to Podcasts": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zu Podcasts wechseln"
+    "Waiting for download" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet auf Download"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Switch to Podcasts"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for download"
           }
         }
       }
     },
-    "Switch to Music": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zu Musik wechseln"
+    "Waiting…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet…"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Switch to Music"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting…"
           }
         }
       }
     },
-    "Player": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Player"
+    "Your most played, last 14 days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Am meisten gehört, letzte 14 Tage"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Player"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your most played, last 14 days"
           }
         }
       }
     },
-    "This album isn't on YouTube Music.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dieses Album gibt es nicht auf YouTube Music."
+    "Your Stats" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Statistik"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This album isn't on YouTube Music."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Stats"
           }
         }
       }
     },
-    "Type at least 3 words of the lyrics.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gib mindestens 3 Wörter aus dem Songtext ein."
+    "YouTube Music doesn't know this album, or it isn't reachable right now." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music kennt dieses Album nicht oder ist gerade nicht erreichbar."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Type at least 3 words of the lyrics."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music doesn't know this album, or it isn't reachable right now."
           }
         }
       }
     },
-    "The lyrics search isn't available right now. Try again later.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Songtext-Suche ist gerade nicht erreichbar. Versuch es später noch mal."
+    "YouTube Music doesn't know this artist, or it isn't reachable right now." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music kennt diesen Künstler nicht oder ist gerade nicht erreichbar."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The lyrics search isn't available right now. Try again later."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music doesn't know this artist, or it isn't reachable right now."
           }
         }
       }
     },
-    "The lyrics search needs online mode.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Songtext-Suche geht nur im Online-Modus."
+    "YouTube Music doesn't know this song." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music kennt diesen Song nicht."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The lyrics search needs online mode."
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music doesn't know this song."
           }
         }
       }
     },
-    "Type at least 3 words of the lyrics, then tap Search": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mindestens 3 Wörter aus dem Songtext eingeben, dann auf Suchen tippen"
+    "YouTube Music is not reachable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music ist nicht erreichbar"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Type at least 3 words of the lyrics, then tap Search"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music is not reachable"
           }
         }
       }
     },
-    "Tap Search to find songs with these lyrics": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Auf Suchen tippen, um Songs mit diesem Text zu finden"
+    "YouTube Music is only available online." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music gibt es nur online."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tap Search to find songs with these lyrics"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music is only available online."
           }
         }
       }
     },
-    "Searching lyrics…": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Suche in Songtexten…"
+    "YouTube Music is turned off. You can turn it on in Settings › YouTube Music." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music ist ausgeschaltet. Du kannst es unter Einstellungen › YouTube Music einschalten."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Searching lyrics…"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music is turned off. You can turn it on in Settings › YouTube Music."
           }
         }
       }
     },
-    "No songs found with these lyrics": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Keine Songs mit diesem Text gefunden"
+    "YouTube Music isn't reachable right now. Try again later." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music ist gerade nicht erreichbar. Versuch es später noch mal."
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No songs found with these lyrics"
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube Music isn't reachable right now. Try again later."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

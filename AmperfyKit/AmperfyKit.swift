@@ -213,6 +213,7 @@ public class AmperKit {
     playerNotificationAdapter = PlayerNotificationAdapter(notificationHandler: notificationHandler)
     curPlayer.addNotifier(notifier: playerNotificationAdapter!)
     PlayerDurationResolver.install(musicPlayer: curPlayer, storage: storage, getBackendApiCB: { self.getMeta($0).backendApi }) // Fork: F-18
+    StreamPrewarmer.install(backendAudioPlayer: backendAudioPlayer, storage: storage) // Fork: F-22
 
     return facadeImpl
   }

@@ -71,7 +71,9 @@ final class PlayableDownloadDelegate: DownloadManagerDelegate {
     }
     guard let playableInfo else { throw DownloadError.alreadyDownloaded }
     return try await Task { @MainActor in
-      return try await backendApi.generateUrl(forDownloadingPlayable: playableInfo)
+      let url = try await backendApi.generateUrl(forDownloadingPlayable: playableInfo)
+      ForkStreamTiming.download(url: url.absoluteString, id: playableInfo.id) // Fork: F-22 measurement
+      return url
     }.value
   }
 
